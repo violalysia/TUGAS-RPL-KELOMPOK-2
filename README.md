@@ -18,15 +18,15 @@ Aplikasi web untuk mengklasifikasikan tingkat kepuasan penumpang maskapai penerb
 
 ```text
 TUGAS-RPL-KELOMPOK-2/
-├── README.md                           # Dokumentasi proyek & pembagian tim
-└── models/                             # Implementasi 10 Class Entitas (Python)
-    ├── user.py                         # Class 1: User (autentikasi & hak akses)
-    ├── dataset.py                      # Class 2: Dataset (validasi & pra-pemrosesan CSV)
-    ├── model_decision_tree.py          # Class 3: ModelDecisionTree (pelatihan & prediksi)
-    ├── evaluasi_model.py               # Class 4: EvaluasiModel (akurasi, presisi, recall, F1)
-    ├── penumpang.py                    # Class 5: Penumpang (data & skor layanan penumpang)
-    ├── survey.py                       # Class 6: Survey (tanggapan survei kepuasan)
-    ├── hasil_prediksi.py               # Class 7: HasilPrediksi (hasil klasifikasi & fitur utama)
-    ├── rekomendasi.py                  # Class 8: Rekomendasi (saran perbaikan layanan)
-    ├── keputusan_bisnis.py             # Class 9: KeputusanBisnis (catatan kebijakan strategis)
-    └── laporan_kepuasan.py             # Class 10: LaporanKepuasan (pratinjau & cetak PDF)
+├── README.md                                 # Dokumentasi proyek & pembagian tim
+└── models/                                   # Implementasi 10 Class Entitas (Python)
+    ├── class_user.py                         # Class 1: User (autentikasi & hak akses)
+    ├── class_dataset.py                      # Class 2: Dataset (validasi & pra-pemrosesan CSV)
+    ├── class_model_decision_tree.py          # Class 3: ModelDecisionTree (pelatihan & prediksi)
+    ├── class_evaluasi_model.py               # Class 4: EvaluasiModel (akurasi, presisi, recall, F1)
+    ├── class_penumpang.py                    # Class 5: Penumpang (data & skor layanan penumpang)
+    ├── class_survey.py                       # Class 6: Survey (tanggapan survei kepuasan)
+    ├── class_hasil_prediksi.py               # Class 7: HasilPrediksi (hasil klasifikasi & fitur utama)
+    ├── class_rekomendasi.py                  # Class 8: Rekomendasi (saran perbaikan layanan)
+    ├── class_keputusan_bisnis.py             # Class 9: KeputusanBisnis (catatan kebijakan strategis)
+    └── class_laporan_kepuasan.py             # Class 10: LaporanKepuasan (pratinjau & cetak PDF)
